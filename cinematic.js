@@ -33,7 +33,7 @@ void main(){float explode=sin(uProgress*3.14159265);float fold=(aLayer-3.5)*.17*
 vec3 p=aPosition;p.y+=(aLayer-3.5)*explode*.18;p=ry(p,fold);p=rx(p,-.25+uProgress*.45);
 float angle=uTime+uProgress*2.5+uPointer.x*.12;p=ry(p,angle);p=rx(p,uPointer.y*.08);
 vNormal=rx(ry(aNormal,angle+fold),-.25+uProgress*.45);vPosition=p;vLayer=aLayer;
-p.x+=mix(1.35,.85,uMobile);p.y+=mix(.0,-.48,uMobile);p.z-=6.3;
+p.x+=mix(1.35,.85,uMobile);p.y+=mix(.0,-1.2,uMobile);p.z-=6.3;
 float near=.1,far=40.;float f=2.35;gl_Position=vec4(f*p.x/uAspect,f*p.y,((far+near)/(near-far))*p.z+(2.*far*near/(near-far)),-p.z);}`;
   const fragment=`precision mediump float;varying vec3 vNormal;varying vec3 vPosition;varying float vLayer;uniform float uWire;
 void main(){vec3 n=normalize(vNormal);float lit=max(0.,dot(n,normalize(vec3(-1.,2.,3.))));float rim=pow(1.-abs(n.z),2.);
@@ -90,7 +90,7 @@ gl_FragColor=vec4(col,1.);}`;
         let q=[v[0],v[1]+(face.layer-3.5)*explode*.18,v[2]];
         q=rx(ry(q,(face.layer-3.5)*.17*explode),-.25+p*.45);
         q=rx(ry(q,angle),pointer.y*.08);
-        q[0]+=mobile?.85:1.35;q[1]+=mobile?-.48:0;q[2]-=6.3;return q;
+        q[0]+=mobile?.85:1.35;q[1]+=mobile?-1.2:0;q[2]-=6.3;return q;
       });
       return {...face,points,depth:points.reduce((sum,v)=>sum+v[2],0)/points.length};
     }).sort((a,b)=>a.depth-b.depth);
