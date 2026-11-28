@@ -39,6 +39,8 @@ Her çalışma klasöründe CSV, schema.sql, analysis.sql, results.json ve yönt
 
 Projeler statik HTML seçkisidir; ziyaretçi tarafında GitHub API çağrısı yapılmaz. sitemap.xml tüm içerik sayfalarını listeler. Ana sayfa ve Hakkımda sayfasında aynı Person kimliği kullanılır. Sosyal profil yalnız doğrulanmış GitHub adresidir.
 
+`notlar/feed.xml` notların RSS akışıdır. Yeni not yayımlandığında akışa `item` olarak eklenir; `pubDate` tarihi notun `datePublished` tarihiyle aynı olmalıdır. `notlar/e-donusum-sozlugu.html` içindeki görünen açıklamalar ile JSON-LD (`DefinedTermSet`) açıklamaları birlikte güncellenir.
+
 
 ## Kaynaklı araştırma ve gereksinim çalışmaları
 
