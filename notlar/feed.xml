@@ -3,9 +3,65 @@
   <channel>
     <title>İbrahim Olcayto Akbudak | Notlar</title>
     <link>https://olcayto-akbudak.github.io/notlar/</link>
-    <description>e-Dönüşüm, UBL-TR, ERP entegrasyonu ve süreç analizi üzerine kaynaklı notlar.</description>
+    <description>e-Dönüşüm, UBL-TR, ERP entegrasyonu ve süreç analizi üzerine kaynaklı notlar ve rehberler.</description>
     <language>tr</language>
     <atom:link href="https://olcayto-akbudak.github.io/notlar/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 e-Dönüşüm mevzuat ve duyuru takvimi</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/mevzuat-takvimi.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/mevzuat-takvimi.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>Yaklaşan tarihler, 2026'nın seçilmiş GİB duyuruları ve ertelenen değişiklikler.</description>
+    </item>
+    <item>
+      <title>598 sıra no.lu VUK Tebliği: e-Belge uygulamalarında neler değişiyor?</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/vuk-598.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/vuk-598.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>1 Ocak 2027'de yürürlüğe girecek değişiklikler ve ERP ekipleri için kontrol listesi.</description>
+    </item>
+    <item>
+      <title>e-Fatura rehberi: gönderimden uygulama yanıtına</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/e-fatura-rehberi.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/e-fatura-rehberi.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>Zarf, sistem yanıtı, temel ve ticari senaryo, sekiz gün kuralı ve hata ayrımı.</description>
+    </item>
+    <item>
+      <title>e-Arşiv Fatura rehberi: fatura, rapor ve yeni test ortamı</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/e-arsiv-rehberi.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/e-arsiv-rehberi.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>Fatura ile rapor arasındaki fark, gönderim süresi, birim kodu ve 7 Aralık testi.</description>
+    </item>
+    <item>
+      <title>e-Arşiv Fatura ve e-SMM’de iptal ve itiraz bildirimi</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/e-arsiv-iptal-itiraz.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/e-arsiv-iptal-itiraz.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>İptal ve itiraz arasındaki fark, kullanılan kanallar ve Ba/Bs etkisi.</description>
+    </item>
+    <item>
+      <title>e-İrsaliye rehberi: sevkiyattan kısmi kabule</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/e-irsaliye-rehberi.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/e-irsaliye-rehberi.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>Sevkten önce gönderim, sistem yanıtı, sanal alıcı, kısmi kabul ve özel durumlar.</description>
+    </item>
+    <item>
+      <title>GİB Portal, özel entegratör ve doğrudan entegrasyon karşılaştırması</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/entegrasyon-yontemleri.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/entegrasyon-yontemleri.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>Üç yöntemin başvuru, imza ve işletim farkları.</description>
+    </item>
+    <item>
+      <title>ERP e-Belge entegrasyonu: analiz ve test kontrol listesi</title>
+      <link>https://olcayto-akbudak.github.io/bilgi-bankasi/erp-e-belge-kontrol-listesi.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/bilgi-bankasi/erp-e-belge-kontrol-listesi.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0300</pubDate>
+      <description>Veri modeli, durumlar, hatalar, mutabakat ve mevzuat değişiklikleri için kontroller.</description>
+    </item>
     <item>
       <title>UBL-TR e-Fatura XML Şema Hataları: Teşhis Sırası ve Örnekler</title>
       <link>https://olcayto-akbudak.github.io/notlar/ubl-tr-sema-hatalari.html</link>
