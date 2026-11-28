@@ -41,6 +41,10 @@ Projeler statik HTML seçkisidir; ziyaretçi tarafında GitHub API çağrısı y
 
 `notlar/feed.xml` notların ve rehberlerin RSS akışıdır. Yeni not veya rehber yayımlandığında akışa `item` olarak eklenir; `pubDate` tarihi sayfanın `datePublished` tarihiyle aynı olmalıdır. `notlar/e-donusum-sozlugu.html` içindeki görünen açıklamalar ile JSON-LD (`DefinedTermSet`) açıklamaları birlikte güncellenir.
 
+## Ortak menü
+
+Türkçe sayfalarda aynı `site-head` menüsü kullanılır; İngilizce sayfanın bağlantıları kendi bölümlerine gider. Görünüm `nav.css`, mobil menü davranışı `nav.js` içindedir. `nav.css` sayfadaki son stil dosyası olmalıdır. Menüye bağlantı eklerken tüm Türkçe sayfalar birlikte güncellenir. `404.html` her adreste açılabildiği için bu sayfadaki dosya ve bağlantı yolları `/` ile başlar.
+
 ## Bilgi bankası
 
 `bilgi-bankasi/` mevzuat ve GİB kılavuzlarına dayanan rehberleri içerir. Resmî kurallarda kaynak gösterilir; teknik öneriler bunlardan açıkça ayrılır. Mevzuat değiştiğinde önce `mevzuat-takvimi.html` ve ilgili rehber güncellenir; sonraki düzeltme ve erteleme duyuruları da kontrol edilir. Güncellenen sayfanın son kaynak kontrolü tarihi, `dateModified` ve `sitemap.xml` kaydı birlikte değiştirilir. Şirket, müşteri veya ürün içi bilgi kullanılmaz.
