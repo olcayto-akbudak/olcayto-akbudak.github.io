@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>İbrahim Olcayto Akbudak | Notlar</title>
+    <link>https://olcayto-akbudak.github.io/notlar/</link>
+    <description>e-Dönüşüm, UBL-TR, ERP entegrasyonu ve süreç analizi üzerine kaynaklı notlar.</description>
+    <language>tr</language>
+    <atom:link href="https://olcayto-akbudak.github.io/notlar/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UBL-TR e-Fatura XML Şema Hataları: Teşhis Sırası ve Örnekler</title>
+      <link>https://olcayto-akbudak.github.io/notlar/ubl-tr-sema-hatalari.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/notlar/ubl-tr-sema-hatalari.html</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0300</pubDate>
+      <description>UBL-TR e-Fatura XML hatalarını XML ayrıştırma, XSD, şematron ve ERP iş kuralları düzeyinde ayırmak için örnekli analiz ve kontrol sırası.</description>
+    </item>
+    <item>
+      <title>2026 e-Fatura paket güncellemesi: entegrasyonda ne kontrol edilmeli?</title>
+      <link>https://olcayto-akbudak.github.io/notlar/efatura-paketi-2026.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/notlar/efatura-paketi-2026.html</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0300</pubDate>
+      <description>GİB’in 27 Temmuz 2026 e-Fatura paketi duyurusu ve 24 Ağustos düzeltmesi: ERP ve entegrasyon tarafında uyum için kontrol edilmesi gereken noktalar.</description>
+    </item>
+    <item>
+      <title>e-Fatura XML doğrulaması hangi hataları yakalar?</title>
+      <link>https://olcayto-akbudak.github.io/notlar/efatura-xml-dogrulama.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/notlar/efatura-xml-dogrulama.html</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0300</pubDate>
+      <description>XSD ve şematron doğrulamasının sınırları; alanlar arası tutarlılık ve aritmetik kontrolleri 57 hata senaryolu örnek çalışmada inceleme.</description>
+    </item>
+    <item>
+      <title>e-Fatura entegrasyonunda timeout sonrası tekrar gönderim nasıl yönetilir?</title>
+      <link>https://olcayto-akbudak.github.io/notlar/efatura-timeout-tekrar-gonderim.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/notlar/efatura-timeout-tekrar-gonderim.html</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0300</pubDate>
+      <description>GİB veya özel entegratör yanıtı alınamadığında belge durumunu ayırt etmek ve mükerrer gönderimi önlemek için analist kontrol listesi.</description>
+    </item>
+    <item>
+      <title>Satın alma–ödeme sürecinde bekleme ve kontrol istisnaları</title>
+      <link>https://olcayto-akbudak.github.io/notlar/p2p-surec-madenciligi.html</link>
+      <guid isPermaLink="true">https://olcayto-akbudak.github.io/notlar/p2p-surec-madenciligi.html</guid>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0300</pubDate>
+      <description>BPI Challenge 2019 olay günlüğünde ödeme blokesi, mal kabul ve fatura kaydı ilişkisini inceleyen süreç madenciliği vaka özeti.</description>
+    </item>
+  </channel>
+</rss>
