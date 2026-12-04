@@ -52,7 +52,7 @@ Türkçe sayfalarda aynı `site-head` menüsü kullanılır; İngilizce sayfanı
 
 ## Kaynaklı araştırma ve gereksinim çalışmaları
 
-[Çalışma merkezi](https://olcayto-akbudak.github.io/arastirma.html) · [Analiz, gereksinim ve kaynak paketi](analiz-projeleri.zip)
+[Çalışma merkezi](https://olcayto-akbudak.github.io/arastirma.html) · [Analiz, gereksinim ve kaynak paketi](https://github.com/olcayto-akbudak/olcayto-akbudak.github.io/blob/main/analiz-projeleri.zip)
 
 - [Aynı UBL, farklı iş kuralları.](ubl-tr-peppol.html): Standart eşleme · kamuya açık teknik örnekler.
 - [Paket değişti. Hangi modül etkileniyor?](gib-paket-etkisi.html): Sürüm etki analizi · gerçek dosya farkı.
